@@ -1,0 +1,18 @@
+{
+  "name": "task-10.1p-server",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@sendgrid/mail": "^8",
+    "cors": "^2",
+    "dotenv": "^16",
+    "express": "^4",
+    "express-rate-limit": "^7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
